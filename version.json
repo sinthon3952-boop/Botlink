@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "download_url": "https://github.com/sinthon3952-boop/Botlink/releases/download/v1.0.1/BotUpdate_v1.0.1.zip",
-  "sha256": "96a836f6ef5d22e0b5217a3d124b72bfb2ef6f0240f9aabe40900437a9d6603a",
-  "changelog": "อัปเดตระบบแก้ไขในส่วนของบังคับปิดแอพ",
+  "version": "1.0.2",
+  "download_url": "https://github.com/sinthon3952-boop/Botlink/releases/download/v1.0.2/BotUpdate_v1.0.2.zip",
+  "sha256": "8e50df257d9d40602b578358c3d19a43fabac9e5b499b2fd0793bcc48a9993ed",
+  "changelog": "อัปเดตระบบเวอร์ชัน 1.0.2",
   "force_update": false
 }
