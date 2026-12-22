@@ -1,7 +1,7 @@
 {
-  "version": "1.0.18",
-  "download_url": "https://github.com/sinthon3952-boop/Botlink/releases/download/v1.0.18/BotUpdate_v1.0.18.zip",
-  "sha256": "33f9d842985250533aafea22ee5d945e683bc4fa65579d906aacf55c11b91a6a",
-  "changelog": "อัปเดตระบบเวอร์ชัน 1.0.18",
+  "version": "1.0.19",
+  "download_url": "https://github.com/sinthon3952-boop/Botlink/releases/download/v1.0.19/BotUpdate_v1.0.19.zip",
+  "sha256": "16f70d94df784622327802a8dd3983330a4d4b99afcc483c82b150922b06d53f",
+  "changelog": "อัปเดตระบบเวอร์ชัน 1.0.19",
   "force_update": false
 }
